@@ -132,6 +132,7 @@ Cette application Android permet de :
             android:layout_marginBottom="20dp"/>
     </LinearLayout>
 </ScrollView>
+ ```
 
 ### EditText utilise un drawable pour avoir un fond stylisé.
 
@@ -155,7 +156,7 @@ Ce drawable sert à styliser les champs `EditText` avec un fond blanc, un contou
         android:right="4dp"
         android:bottom="4dp"/>
 </shape>
-
+ ```
 ## Étape 3 : Interface du récapitulatif (res/layout/activity_screen2.xml)
 
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -181,6 +182,7 @@ Ce drawable sert à styliser les champs `EditText` avec un fond blanc, un contou
         android:text="Retour"
         android:layout_marginTop="20dp"/>
 </LinearLayout>
+
 ## Étape 4 : Code de l’écran Formulaire (MainActivity.java)
 
 package com.example.lab3;
@@ -231,6 +233,7 @@ public class MainActivity extends AppCompatActivity {
         });
     }
 }
+
 ## Étape 5 : Code du récapitulatif (Screen2Activity.java)
 
 package com.example.lab3;
@@ -276,6 +279,7 @@ public class Screen2Activity extends AppCompatActivity {
         return (s == null || s.trim().isEmpty()) ? "—" : s.trim();
     }
 }
+
 ## Étape 6 : Déclaration des activités (AndroidManifest.xml)
 
 <application

@@ -132,9 +132,16 @@ Cette application Android permet de :
             android:layout_marginBottom="20dp"/>
     </LinearLayout>
 </ScrollView>
+
 ### EditText utilise un drawable pour avoir un fond stylisé.
 
-## Étape 2 : Drawable pour les champs (res/drawable/edittext_background.xml)
+## Étape 2 : Drawable pour les champs
+
+**Fichier : `res/drawable/edittext_background.xml`**
+
+Ce drawable sert à styliser les champs `EditText` avec un fond blanc, un contour gris clair et des coins arrondis.
+
+```xml
 <shape xmlns:android="http://schemas.android.com/apk/res/android"
     android:shape="rectangle">
     <solid android:color="#FFFFFF"/>
@@ -148,7 +155,9 @@ Cette application Android permet de :
         android:right="4dp"
         android:bottom="4dp"/>
 </shape>
-Étape 3 : Interface du récapitulatif (res/layout/activity_screen2.xml)
+
+## Étape 3 : Interface du récapitulatif (res/layout/activity_screen2.xml)
+
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -173,6 +182,7 @@ Cette application Android permet de :
         android:layout_marginTop="20dp"/>
 </LinearLayout>
 ## Étape 4 : Code de l’écran Formulaire (MainActivity.java)
+
 package com.example.lab3;
 
 import android.content.Intent;
@@ -222,6 +232,7 @@ public class MainActivity extends AppCompatActivity {
     }
 }
 ## Étape 5 : Code du récapitulatif (Screen2Activity.java)
+
 package com.example.lab3;
 
 import android.content.Intent;
@@ -266,6 +277,7 @@ public class Screen2Activity extends AppCompatActivity {
     }
 }
 ## Étape 6 : Déclaration des activités (AndroidManifest.xml)
+
 <application
     ...>
 
@@ -278,6 +290,8 @@ public class Screen2Activity extends AppCompatActivity {
 
     <activity android:name=".Screen2Activity"/>
 </application>
-## LES CAPTURES:
-![] (https://github.com/user-attachments/assets/43211d87-fc91-4229-ae28-28df936d2fde)
-![] (https://github.com/user-attachments/assets/df14788f-0830-4ef2-9edd-1bd42cc430ed)
+
+## LES CAPTURES
+
+![](https://github.com/user-attachments/assets/43211d87-fc91-4229-ae28-28df936d2fde)
+![](https://github.com/user-attachments/assets/df14788f-0830-4ef2-9edd-1bd42cc430ed)
